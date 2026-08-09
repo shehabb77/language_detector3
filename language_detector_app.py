@@ -110,7 +110,3 @@ if st.button("Detect Language"):
     else:
         st.warning("Please enter some text before predicting.")
 
-with open("streamlit_app.py", "w") as f:
-    f.write(streamlit_app_code)
-
-print("Streamlit app 'streamlit_app.py' created. Now launching...")
